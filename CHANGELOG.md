@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.3.0](https://github.com/aws-actions/amazon-ecs-deploy-express-service/compare/v1.2.2...v1.3.0) (2026-12-17)
+
+
+### Features
+
+* add cpu-architecture input for ARM64 services ([#87](https://github.com/aws-actions/amazon-ecs-deploy-express-service/issues/87)) ([5fead26](https://github.com/aws-actions/amazon-ecs-deploy-express-service/commit/5fead26f286bd7fca8f8ef15bd9154ad57d3f0ee)), closes [#84](https://github.com/aws-actions/amazon-ecs-deploy-express-service/issues/84)
+* support bring-your-own task definition via task-definition-arn ([#61](https://github.com/aws-actions/amazon-ecs-deploy-express-service/issues/61)) ([bcf295c](https://github.com/aws-actions/amazon-ecs-deploy-express-service/commit/bcf295c2d4a410b3502e3229b588af46abf121b3))
+
+
+### Bug Fixes
+
+* **ci:** check out PR head repository in Package workflow ([#88](https://github.com/aws-actions/amazon-ecs-deploy-express-service/issues/88)) ([c2f8eb5](https://github.com/aws-actions/amazon-ecs-deploy-express-service/commit/c2f8eb51855888b2e4937f3d5b4482d652aa2055))
+* treat rollback statuses as terminal deployment failures ([#62](https://github.com/aws-actions/amazon-ecs-deploy-express-service/issues/62)) ([eb489b3](https://github.com/aws-actions/amazon-ecs-deploy-express-service/commit/eb489b3f09f276e215bcf0a769e3471f983723db))
+
 ### [1.2.2](https://github.com/aws-actions/amazon-ecs-deploy-express-service/compare/v1.2.1...v1.2.2) (2026-06-30)
 
 ### [1.2.1](https://github.com/aws-actions/amazon-ecs-deploy-express-service/compare/v1.2.0...v1.2.1) (2026-04-15)
