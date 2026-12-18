@@ -20,7 +20,7 @@ jobs:
 
     - name: Print current build ID
       run: |
-        echo Integration test run: githubactionsamazonecsdeplo-cgLSI6gSDu11:64c41f27-a8d2-4c2e-aa39-576fd0d9fa51
+        echo Integration test run: githubactionsamazonecsdeplo-cgLSI6gSDu11:53af9f83-a94f-4270-bf5b-31489cf2d835
 
     - name: Configure AWS credentials
       uses: aws-actions/configure-aws-credentials@v4
