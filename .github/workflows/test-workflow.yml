@@ -20,7 +20,7 @@ jobs:
 
     - name: Print current build ID
       run: |
-        echo Integration test run: githubactionsamazonecsdeplo-cgLSI6gSDu11:52af5e37-d197-485a-9a0d-da239a53c7e9
+        echo Integration test run: githubactionsamazonecsdeplo-cgLSI6gSDu11:64c41f27-a8d2-4c2e-aa39-576fd0d9fa51
 
     - name: Configure AWS credentials
       uses: aws-actions/configure-aws-credentials@v4
@@ -30,7 +30,7 @@ jobs:
         aws-region: us-west-2
 
     - name: Deploy Amazon ECS Express Service
-      uses: aws-actions/amazon-ecs-deploy-express-service@d19ae63938aff398724c08f3dca2c37bb7a2f865
+      uses: aws-actions/amazon-ecs-deploy-express-service@fac9328e4cb23fdf572526b66626700cae2dfa39
       with:
         service-name: github-actions-deploy-express-integ-test
         image: public.ecr.aws/nginx/nginx:latest
